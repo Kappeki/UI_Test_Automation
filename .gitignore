@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Selenium logs
+*.log
+
+# Virtual environments
+venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
